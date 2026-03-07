@@ -1,0 +1,36 @@
+{
+    "app_info": {
+        "name": "Pardoc",
+        "version": "1.0.0",
+        "developer": "Pardus Topluluğu"
+    },
+    "settings": {
+        "autosave": true,
+        "autosave_interval_seconds": 300,
+        "default_font": "DejaVu Sans 11",
+        "theme": "system",
+        "default_format": ".pdoc"
+    },
+    "styles": {
+        "normal": {
+            "font_family": "DejaVu Sans",
+            "font_size": 11,
+            "line_spacing": 1.15
+        },
+        "h1": {
+            "font_size": 22,
+            "weight": "bold",
+            "color": "#214192",
+            "margin_top": 20
+        },
+        "h2": {
+            "font_size": 18,
+            "weight": "bold",
+            "color": "#214192"
+        }
+    },
+    "dictionary": {
+        "primary_lang": "tr_TR",
+        "spellcheck_enabled": true
+    }
+}
